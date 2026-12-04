@@ -18,6 +18,7 @@ export const paths = {
     citationBuilding: "uslugi/izgrazhdane-citacii-sofia",
     seoServices: "uslugi/seo-uslugi-sofia",
     seoAgency: "uslugi/seo-agenciya-sofia",
+    googleAds: "uslugi/google-ads-reklama-sofia",
   },
   areas: {
     hub: "rayoni",

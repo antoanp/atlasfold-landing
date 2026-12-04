@@ -9,6 +9,7 @@ import { LeadCtaSection } from "@/components/lead-capture/lead-cta-section";
 type Namespace =
   | "seoServicesPage"
   | "seoAgencyPage"
+  | "googleAdsPage"
   | "internetMarketingPage"
   | "marketingAgencyPage";
 
@@ -93,6 +94,11 @@ export async function SeoLandingPage({
   const related = t.raw("related.items") as LinkItem[];
   const areaLinks = t.raw("localReferences.links") as LinkItem[];
   const hook = t.raw("hook") as string[];
+  const hasImage = t.has("imageSrc");
+  const hasContactCta = t.has("contactCta.title");
+  const footerT = hasContactCta
+    ? await getTranslations({ locale, namespace: "footer" })
+    : null;
 
   const serviceSchema = {
     "@context": "https://schema.org",
@@ -159,16 +165,18 @@ export async function SeoLandingPage({
               {t("subheadline")}
             </p>
 
-            <figure className="mt-10 overflow-hidden rounded-2xl border border-gray-100 bg-card shadow-sm">
-              <Image
-                src={t("imageSrc")}
-                alt={t("image1Alt")}
-                width={1200}
-                height={630}
-                className="h-auto w-full"
-                priority
-              />
-            </figure>
+            {hasImage && (
+              <figure className="mt-10 overflow-hidden rounded-2xl border border-gray-100 bg-card shadow-sm">
+                <Image
+                  src={t("imageSrc")}
+                  alt={t("image1Alt")}
+                  width={1200}
+                  height={630}
+                  className="h-auto w-full"
+                  priority
+                />
+              </figure>
+            )}
 
             <div className={`mt-10 space-y-4 ${body}`}>
               {hook.map((p, i) => (
@@ -259,7 +267,33 @@ export async function SeoLandingPage({
               </div>
             </section>
 
-            <LeadCtaSection namespace={namespace} className="mt-14" />
+            {footerT ? (
+              <section className="mt-14 rounded-2xl border border-gray-100 bg-card px-6 py-12 text-center shadow-sm lg:px-12">
+                <h2 className="font-display text-3xl font-extrabold lg:text-4xl">
+                  {t("contactCta.title")}{" "}
+                  <span className="font-accent italic">{t("contactCta.titleAccent")}</span>
+                </h2>
+                <p className="mx-auto mt-4 max-w-2xl font-body text-base leading-relaxed text-text-secondary">
+                  {t("contactCta.body")}
+                </p>
+                <div className="mt-8 flex flex-col items-center justify-center gap-3 sm:flex-row">
+                  <a
+                    href={`tel:${footerT("nap.phone").replace(/\s/g, "")}`}
+                    className="inline-flex items-center gap-2 rounded-full bg-cta px-8 py-3 font-body text-sm font-semibold text-white transition-opacity hover:opacity-90"
+                  >
+                    {footerT("nap.phone")}
+                  </a>
+                  <a
+                    href={`mailto:${footerT("nap.email")}`}
+                    className="inline-flex items-center gap-2 rounded-full border border-gray-200 bg-white px-8 py-3 font-body text-sm font-semibold text-text-primary transition-colors hover:bg-gray-50"
+                  >
+                    {footerT("nap.email")}
+                  </a>
+                </div>
+              </section>
+            ) : (
+              <LeadCtaSection namespace={namespace} className="mt-14" />
+            )}
 
             <section className="mt-14 border-t border-gray-200 pt-10">
               <h2 className="font-display text-lg font-bold text-text-primary">{t("related.title")}</h2>

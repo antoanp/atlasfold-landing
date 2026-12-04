@@ -36,6 +36,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "monthly",
     },
     {
+      path: `/${paths.services.googleAds}`,
+      priority: 0.8,
+      changeFrequency: "monthly",
+    },
+    {
       path: `/${paths.services.googleMapsRanking}`,
       priority: 0.8,
       changeFrequency: "monthly",

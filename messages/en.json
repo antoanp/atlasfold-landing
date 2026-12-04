@@ -383,7 +383,8 @@
       "citationBuilding": "Citation Building Sofia",
       "seoServices": "SEO Services",
       "seoAgency": "SEO Agency",
-      "bestAgency": "Best Marketing Agency in Sofia"
+      "bestAgency": "Best Marketing Agency in Sofia",
+      "googleAds": "Google Ads Management"
     },
     "copyright": "© 2026 Atlas Fold. All rights reserved.",
     "email": "antoan@atlasfold.com"
@@ -405,7 +406,7 @@
         "<highlight>Website optimisation</highlight> - included when you have a website and provide edit access (or your web person commits in writing to implement the changes within 10 business days).",
         "<highlight>Authority signal building</highlight> - high-quality local citations and backlinks relevant to your business category."
       ],
-      "p2": "We do not manage Google Ads, Meta Ads, or any paid advertising channels. Our services are exclusively organic local SEO."
+      "p2": "Google Ads management is a separate service with its own price and terms, described on the Google Ads page and confirmed in writing before it starts. The ad budget is paid directly to Google. We do not manage any other paid advertising channels, and the guarantee in Section 3 applies only to organic local SEO."
     },
     "section2": {
       "title": "2. Billing & Payment Terms",
@@ -698,6 +699,10 @@
         {
           "label": "How to choose a strong agency",
           "href": "/naj-dobrata-marketingova-agenciya-v-sofia"
+        },
+        {
+          "label": "Google Ads Management",
+          "href": "/uslugi/google-ads-reklama-sofia"
         }
       ]
     },
@@ -734,7 +739,7 @@
           "On-page SEO - titles, structure, internal links, local pages, structured data.",
           "Citation building - consistent business details (name, address or area, phone) in suitable Bulgarian and international directories.",
           "Review strategy - how to collect genuine reviews within Google's rules.",
-          "We do not manage Google Ads, Meta Ads or social profiles. If you need them we will say so and recommend handing them to a specialist."
+          "We do not manage social profiles or Meta Ads. We run Google Ads as a separate service at 150 € a month; if you need anything else we will say so and recommend a specialist."
         ],
         "outro": "This narrow scope is deliberate: an agency that does everything rarely does everything equally well."
       },
@@ -814,7 +819,7 @@
       "items": {
         "q1": {
           "question": "Do you manage Google Ads or social media?",
-          "answer": "No. We specialise in organic local SEO. If you need paid campaigns or social media we will tell you honestly."
+          "answer": "Google Ads - yes, as a separate service at 150 € a month plus the ad budget, which you pay directly to Google. We do not manage social media. Our main specialisation remains organic local SEO."
         },
         "q2": {
           "question": "Do I have to choose between advertising and SEO?",
@@ -900,6 +905,10 @@
         {
           "label": "Why Atlas Fold is the best choice",
           "href": "/naj-dobrata-marketingova-agenciya-v-sofia"
+        },
+        {
+          "label": "Google Ads Management",
+          "href": "/uslugi/google-ads-reklama-sofia"
         }
       ]
     },
@@ -911,7 +920,7 @@
     "imageSrc": "/images/og-image.png",
     "image1Alt": "Atlas Fold - specialist marketing agency for local SEO in Sofia",
     "hook": [
-      "Atlas Fold is a marketing agency in Sofia with a narrow focus on local SEO. While most agencies offer everything - social media, advertising, web design - we work only on the Google Business Profile, the website and local citations.",
+      "Atlas Fold is a marketing agency in Sofia with a narrow focus on local SEO. While most agencies offer everything - social media, advertising, web design - we work mainly on the Google Business Profile, the website and local citations. We run Google ads only as a separate service.",
       "This page is for people wondering whether they need a specialist agency or a full package of services, and what exactly they get with us."
     ],
     "sections": [
@@ -947,7 +956,7 @@
       {
         "title": "What we do not do",
         "items": [
-          "We do not run Google Ads or Meta Ads campaigns.",
+          "We do not run Meta Ads (Facebook and Instagram) campaigns. We run Google Ads only as a separate service at 150 € a month.",
           "We do not manage social profiles or build websites from scratch.",
           "We do not buy reviews, use fake profiles or put your profile at risk.",
           "We do not make promises without conditions or a deadline - our guarantee is in writing, with clear conditions, and is measured on day 90."
@@ -1006,7 +1015,7 @@
       "items": {
         "q1": {
           "question": "How are you different from an ordinary marketing agency?",
-          "answer": "We do only local SEO. No ads, social media or web design - so our focus is narrower and deeper."
+          "answer": "Our core work is local SEO. We do not do social media or web design, and we run Google ads only as a separate service - so our focus is narrower and deeper."
         },
         "q2": {
           "question": "Who will work on my project?",
@@ -2683,7 +2692,7 @@
     "image1Alt": "Atlas Fold - SEO services for local businesses in Sofia",
     "hook": [
       "When a business owner in Sofia searches for SEO services, they usually want one of two things: to know exactly what they will pay for, or to compare offers that all sound the same. The trouble is that SEO is such a broad word that two agencies can charge the same amount and do completely different work. This page explains what Atlas Fold's SEO services include, what they leave out, and how to judge whether they fit you.",
-      "We only do local SEO: the work that decides whether your business appears among the top three places on the Google map when a customer in Sofia searches for what you offer. We do not sell social media, ads or web design as an add-on. That keeps the list below short and measurable, and you can check every item on it yourself."
+      "Our SEO services are local SEO only: the work that decides whether your business appears among the top three places on the Google map when a customer in Sofia searches for what you offer. We do not sell social media or web design as an add-on to SEO, and Google Ads is a separate service with its own price. That keeps the list below short and measurable, and you can check every item on it yourself."
     ],
     "sections": [
       {
@@ -2721,7 +2730,7 @@
       {
         "title": "What our SEO services do not include",
         "paragraphs": [
-          "An honest list of exclusions prevents misunderstandings. We do not manage social media, run Google Ads campaigns, build websites from scratch as a main service, or buy links or reviews. If you need any of that, work with a specialist in that field - and we will tell you during the audit if we see that it matters more than SEO.",
+          "An honest list of exclusions prevents misunderstandings. We do not manage social media, build websites from scratch as a main service, or buy links or reviews. Google Ads is not part of the SEO services: we run it as a separate service with its own price. If you need anything beyond that, work with a specialist in that field - and we will tell you during the audit if we see that it matters more than SEO.",
           "Local SEO also does not help businesses without local customers, such as an online shop that sells nationwide. Other approaches fit those cases better, and there is no point paying for a service that cannot help you."
         ]
       },
@@ -2899,6 +2908,10 @@
         {
           "label": "Local SEO in Lozenets",
           "href": "/rayoni/lozenets"
+        },
+        {
+          "label": "Google Ads Management",
+          "href": "/uslugi/google-ads-reklama-sofia"
         }
       ]
     },
@@ -2981,7 +2994,7 @@
         "paragraphs": [
           "A general agency spreads its attention across ads, social media, websites and SEO. Local SEO is a different discipline: map position depends on the searcher's proximity, categories, reviews and consistent data - not only the text of a website. From different points in Sofia the same business can be first in one district and outside the top twenty in another.",
           "That is why we measure with heatmaps from points across the whole Sofia grid, not a single check from an office computer. It is the most common flaw in reports that look good but do not reflect what the customer on the street sees.",
-          "Specialisation has a limit too. We do not do everything: if you need Google Ads campaigns or social media, we will recommend someone who does that every day."
+          "Specialisation has a limit too. We do not do everything: we run Google Ads as a separate service, and if you need social media or Facebook and Instagram ads, we will recommend someone who does that every day."
         ]
       },
       {
@@ -3059,7 +3072,7 @@
         ],
         "items": [
           "run a nationwide online shop with no local customers;",
-          "are looking for an agency for social media, video or ads;",
+          "are looking for an agency for social media, video or Facebook and Instagram ads;",
           "expect a result in a week or a position guaranteed without conditions;",
           "do not want to collect reviews from your customers."
         ]
@@ -3102,7 +3115,7 @@
         },
         "q3": {
           "question": "What is the difference between an SEO agency and a marketing agency?",
-          "answer": "A marketing agency usually covers many channels - social media, ads, content. An SEO agency focuses on organic visibility in search. Atlas Fold focuses only on local SEO and Google Maps."
+          "answer": "A marketing agency usually covers many channels - social media, ads, content. An SEO agency focuses on organic visibility in search. Atlas Fold focuses on local SEO and Google Maps; we run Google ads only as a separate service."
         },
         "q4": {
           "question": "What is the difference between local SEO and regular SEO?",
@@ -3162,11 +3175,203 @@
         {
           "label": "Atlas Fold – the best agency in Sofia",
           "href": "/naj-dobrata-marketingova-agenciya-v-sofia"
+        },
+        {
+          "label": "Google Ads Management",
+          "href": "/uslugi/google-ads-reklama-sofia"
         }
       ]
     },
     "serviceType": "SEO agency (local SEO)",
     "serviceDescription": "SEO agency for local businesses in Sofia, specialising in Google Business Profile, on-page SEO, citations, reviews and Google Maps measurement."
+  },
+  "googleAdsPage": {
+    "metadataTitle": "Google Ads Management in Sofia - 150 € a Month | Atlas Fold",
+    "metadataDesc": "Google Ads management for businesses in Sofia: one campaign for your service, enquiry tracking and a weekly report. 150 € a month, no setup fee.",
+    "breadcrumb": {
+      "home": "Home",
+      "services": "Services",
+      "current": "Google Ads management"
+    },
+    "badge": "Google Ads",
+    "headline": "Google Ads management in Sofia -",
+    "headlineAccent": "as a separate add-on.",
+    "subheadline": "One Search campaign for the service you want the most new customers from. 150 € a month for the management, no setup fee. You pay the ad budget directly to Google with your own card.",
+    "hook": [
+      "Ranking on Google Maps needs no ad budget, so it remains the foundation of our work. Sometimes, though, you want enquiries faster while your map position is still growing, or you already spend on ads without knowing what they bring you. For those cases we run Google Ads as a separate service that changes nothing in the terms of local SEO.",
+      "This page describes what you get, what it costs, what we do not promise and what is needed to start. If you already have an ad account you can ask for a free review - read-only, no changes."
+    ],
+    "sections": [
+      {
+        "title": "What the management includes",
+        "items": [
+          "One Search campaign for one service - the one you want the most new customers from, chosen together with you.",
+          "A campaign in your own ad account, linked to your Google profile, so the ad can also appear in Google Maps.",
+          "Keywords for the service and the area, negative keywords and ad copy in Bulgarian.",
+          "Tracking of submitted forms and of calls from the ad and from the website. We do not launch a campaign without working tracking.",
+          "A weekly report: every week we write how many enquiries the ad recorded, and you tell us which of them were genuine."
+        ]
+      },
+      {
+        "title": "What it costs",
+        "paragraphs": [
+          "Management costs 150 € a month, on a separate line of the same proforma as local SEO. There is no setup fee. The price is the same for every business and is not reduced when combined with other services.",
+          "The ad budget is separate and does not pass through us. You pay it directly to Google with your own card, which you enter yourself in your account. We calculate the minimum monthly budget for your area from real cost-per-click prices, and you accept it in writing before the start."
+        ]
+      },
+      {
+        "title": "Term and conditions",
+        "items": [
+          "The first 90 days are for collecting data and setting up. After that the service continues month to month with 30 days' notice.",
+          "Stopping the ads does not change the work on your Google profile or the terms of local SEO.",
+          "We work with one ads client per niche and district - the same rule as for local SEO.",
+          "Work starts after the add-on is paid.",
+          "A campaign is not launched without tracking that has been checked with a test form and a test call."
+        ]
+      },
+      {
+        "title": "What is needed to start",
+        "items": [
+          "A website with a page for the advertised service and a thank-you page after a submitted form. If you have no website, Google Ads waits for the website.",
+          "Someone who answers enquiries within minutes.",
+          "An ad account that we link to our manager account, or a new account in your name. You enter the card yourself."
+        ]
+      },
+      {
+        "title": "What we do not promise",
+        "paragraphs": [
+          "We do not promise a number of enquiries, a cost per enquiry, a return on ad spend, an ad position or revenue. The first 90 days are for learning, and the result depends on the tracking, the page we send visitors to and the budget.",
+          "The local SEO guarantee, where there is one, applies only to the organic ranking on the Google Maps grid, not to the ads. If you buy only the ads, there is no guarantee."
+        ]
+      },
+      {
+        "title": "How we start",
+        "ordered": true,
+        "cards": [
+          {
+            "title": "Free review",
+            "body": "If you already have an ad account, we look at it read-only and within 3 working days you get a written report: what works, where money is spent without customers and what to fix first. If you have no account, we check the budget. The management offer comes after the report."
+          },
+          {
+            "title": "Payment",
+            "body": "We add the ads as a separate line on the proforma. Work starts after payment."
+          },
+          {
+            "title": "Access",
+            "body": "We link your ad account to our manager account or create a new one in your name. You enter the card yourself."
+          },
+          {
+            "title": "Six questions",
+            "body": "Short questions about the service, the areas, how many enquiries become customers and what sets you apart from competitors."
+          },
+          {
+            "title": "Tracking and budget",
+            "body": "We set up the tracking and check it with a test form and a test call. You accept the monthly budget in writing."
+          },
+          {
+            "title": "Launch and weekly reports",
+            "body": "The campaign is launched after we have reviewed it. Every week you get a report on how many enquiries the ad recorded."
+          }
+        ]
+      }
+    ],
+    "localReferences": {
+      "title": "Advertising for businesses in your district",
+      "p1": "Ads work best when they target the district your customers come from. That is why the campaign is built around the service and the district, not the whole city.",
+      "p2": "See our pages for the districts we serve most often:",
+      "links": [
+        {
+          "label": "Local SEO in Lozenets →",
+          "href": "/rayoni/lozenets"
+        },
+        {
+          "label": "Local SEO in Mladost →",
+          "href": "/rayoni/mladost"
+        },
+        {
+          "label": "Local SEO in Lyulin →",
+          "href": "/rayoni/lyulin"
+        },
+        {
+          "label": "Local SEO in Iztok →",
+          "href": "/rayoni/iztok"
+        }
+      ]
+    },
+    "faq": {
+      "title": "Google Ads management - frequently asked",
+      "titleAccent": "questions.",
+      "items": {
+        "q1": {
+          "question": "How much does Google Ads management cost?",
+          "answer": "150 € a month, on a separate line of the proforma, with no setup fee. The ad budget is separate and you pay it directly to Google."
+        },
+        "q2": {
+          "question": "What is the minimum ad budget?",
+          "answer": "It is calculated for your service and area from real cost-per-click prices and accepted in writing before the start. That is why there is no single amount for every business."
+        },
+        "q3": {
+          "question": "Does the ad money pass through Atlas Fold?",
+          "answer": "No. You pay the budget directly to Google with your own card, which you enter in your account. Only the management fee stays with us."
+        },
+        "q4": {
+          "question": "How fast will enquiries come?",
+          "answer": "We do not promise a timeframe or a number of enquiries. The first 90 days are for collecting data and setting up. Every week you get a report on how many enquiries the ad recorded."
+        },
+        "q5": {
+          "question": "Can I stop the ads?",
+          "answer": "After the first 90 days - at any time with 30 days' notice. Stopping does not change the work on your Google profile or the terms of local SEO."
+        },
+        "q6": {
+          "question": "Do I need a website?",
+          "answer": "Yes. You need a page for the advertised service and a thank-you page after a submitted form. If you have no website, Google Ads waits for the website."
+        },
+        "q7": {
+          "question": "Do you offer Facebook and Instagram ads?",
+          "answer": "Not at the moment. We offer Google Ads management."
+        },
+        "q8": {
+          "question": "How do I start?",
+          "answer": "Call or write to us. If you already have an ad account, we look at it read-only and within 3 working days you get a written report; if you do not, we check the budget. The management offer comes after that."
+        }
+      }
+    },
+    "contactCta": {
+      "title": "Want us to look at",
+      "titleAccent": "your ads?",
+      "body": "Call or write and we will agree whether to start with a free review of your ad account or with a budget check. The review is read-only - we change nothing."
+    },
+    "related": {
+      "title": "Related services & areas",
+      "items": [
+        {
+          "label": "Local SEO in Sofia",
+          "href": "/uslugi/lokalno-seo-sofia"
+        },
+        {
+          "label": "Google Maps Ranking in Sofia",
+          "href": "/uslugi/google-maps-klasirane-sofia"
+        },
+        {
+          "label": "SEO services in Sofia",
+          "href": "/uslugi/seo-uslugi-sofia"
+        },
+        {
+          "label": "SEO agency in Sofia",
+          "href": "/uslugi/seo-agenciya-sofia"
+        },
+        {
+          "label": "Internet Marketing Service in Sofia",
+          "href": "/uslugi/internet-marketing-sofia"
+        },
+        {
+          "label": "Marketing Agency in Sofia",
+          "href": "/uslugi/marketing-agenciya-sofia"
+        }
+      ]
+    },
+    "serviceType": "Google Ads management",
+    "serviceDescription": "Google Ads (Search) management for local businesses in Sofia: one campaign for the service, enquiry tracking and a weekly report. 150 € a month, with the ad budget paid directly to Google."
   },
   "sredetsAreaPage": {
     "metadataTitle": "Local SEO in Central Sofia (Sredets) | Atlas Fold",

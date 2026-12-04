@@ -112,6 +112,12 @@ export function Footer({ localeAlternates }: FooterProps = {}) {
               >
                 {t("services.citationBuilding")}
               </Link>
+              <Link
+                href={localePath(locale, paths.services.googleAds)}
+                className="hover:text-text-primary"
+              >
+                {t("services.googleAds")}
+              </Link>
             </nav>
           </div>
 
