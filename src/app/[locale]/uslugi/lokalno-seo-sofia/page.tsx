@@ -31,7 +31,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       title: t("metadataTitle"),
       description: t("metadataDesc"),
       url: `${baseUrl}/${locale}/${PATH}`,
-      siteName: "Atlas Fold",
+      siteName: "Atlas Fold SEO",
       locale: locale === "bg" ? "bg_BG" : "en_US",
       type: "article",
       images: [
@@ -81,7 +81,7 @@ export default async function LocalSeoSofiaPage({ params }: Props) {
     provider: {
       "@type": "LocalBusiness",
       "@id": `${baseUrl}/#business`,
-      name: "Atlas Fold",
+      name: "Atlas Fold SEO",
     },
     areaServed: {
       "@type": "City",

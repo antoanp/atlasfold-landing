@@ -150,7 +150,7 @@ function loadAll(): Map<string, Partial<Record<Locale, LoadedPost>>> {
         updated: optDate(fm, "updated", rel),
         tags,
         ogImage,
-        author: typeof fm.author === "string" && fm.author.trim() ? fm.author.trim() : "Atlas Fold",
+        author: typeof fm.author === "string" && fm.author.trim() ? fm.author.trim() : "Atlas Fold SEO",
         draft: fm.draft === true,
         readingMinutes: Math.max(1, Math.round(countWords(parsed.content) / WORDS_PER_MINUTE)),
         href: `/${locale}/${paths.blog.hub}/${slug}`,

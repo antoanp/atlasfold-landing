@@ -39,7 +39,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const count = getAllPosts(locale).filter((p) => p.tags.includes(label)).length;
 
   return {
-    title: `${label} — ${t("indexTitle")} — Atlas Fold`,
+    title: `${label} — ${t("indexTitle")} — Atlas Fold SEO`,
     description: t("indexTagline"),
     alternates: { canonical: `${BASE_URL}/${locale}/${HUB}/tema/${tag}` },
     robots: { index: count >= 2, follow: true },

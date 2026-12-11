@@ -32,7 +32,7 @@ export async function generateMetadata({
       title: t("metadataTitle"),
       description: t("metadataDesc"),
       url: `${baseUrl}/${locale}/${PATH}`,
-      siteName: "Atlas Fold",
+      siteName: "Atlas Fold SEO",
       locale: locale === "bg" ? "bg_BG" : "en_US",
       type: "website",
       images: [

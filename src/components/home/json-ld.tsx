@@ -159,7 +159,7 @@ export async function HomePageJsonLd({ locale }: HomePageJsonLdProps) {
     "@type": "WebSite",
     "@id": `${baseUrl}/#website`,
     url: baseUrl,
-    name: "Atlas Fold",
+    name: "Atlas Fold SEO",
     inLanguage: ["bg", "en"],
     publisher: { "@id": `${baseUrl}/#organization` },
   };
@@ -168,7 +168,7 @@ export async function HomePageJsonLd({ locale }: HomePageJsonLdProps) {
     "@context": "https://schema.org",
     "@type": "Organization",
     "@id": `${baseUrl}/#organization`,
-    name: "Atlas Fold",
+    name: "Atlas Fold SEO",
     url: baseUrl,
     logo: `${baseUrl}/images/icon-512.png`,
     contactPoint: {

@@ -39,7 +39,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       title: t("metadataTitle"),
       description: t("metadataDesc"),
       url: `${baseUrl}/${locale}/${PATH}`,
-      siteName: "Atlas Fold",
+      siteName: "Atlas Fold SEO",
       locale: locale === "bg" ? "bg_BG" : "en_US",
       type: "website",
       images: [{ url: ogImage, width: 1200, height: 630, alt: t("metadataTitle") }],
@@ -71,7 +71,7 @@ export default async function AreasHubPage({ params }: Props) {
     name: t("metadataTitle"),
     description: t("metadataDesc"),
     url: pageUrl,
-    isPartOf: { "@type": "WebSite", name: "Atlas Fold", url: `${baseUrl}/${locale}` },
+    isPartOf: { "@type": "WebSite", name: "Atlas Fold SEO", url: `${baseUrl}/${locale}` },
     mainEntity: {
       "@type": "ItemList",
       itemListElement: areas.map((a, i) => ({

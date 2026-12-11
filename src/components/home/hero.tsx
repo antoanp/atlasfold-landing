@@ -4,11 +4,7 @@ import { useTranslations } from "next-intl";
 import { SectionWrapper } from "@/components/ui/section-wrapper";
 import { LeadCaptureCtaButton } from "@/components/lead-capture/lead-capture-cta-button";
 
-type HeroProps = {
-  userLocation?: string | null;
-};
-
-export function Hero({ userLocation }: HeroProps) {
+export function Hero() {
   const t = useTranslations("hero");
   const tLeadCta = useTranslations("leadCta");
 
@@ -17,9 +13,9 @@ export function Hero({ userLocation }: HeroProps) {
       <div className="flex w-full flex-col gap-8 lg:flex-row lg:items-center lg:justify-between">
         <div className="max-w-2xl">
           <span className="mb-4 inline-block font-body text-sm text-success">
-            ● {userLocation ?? t("location")}
+            ● {t("location")}
           </span>
-          <h1 className="font-display text-4xl font-extrabold tracking-tight leading-[1.1] lg:text-7xl">
+          <h1 className="font-display text-4xl font-extrabold tracking-tight leading-[1.1] lg:text-5xl">
             {t("headline")}{" "}
           </h1>
           <p className="mt-6 font-body text-lg text-text-secondary">

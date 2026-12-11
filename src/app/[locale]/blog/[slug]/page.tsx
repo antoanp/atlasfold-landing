@@ -66,14 +66,14 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const image = meta.ogImage ? `${BASE_URL}${meta.ogImage}` : `${BASE_URL}/images/og-image.png`;
 
   return {
-    title: `${meta.title} — Atlas Fold`,
+    title: `${meta.title} — Atlas Fold SEO`,
     description: meta.description,
     alternates: { canonical: url, languages },
     openGraph: {
-      title: `${meta.title} — Atlas Fold`,
+      title: `${meta.title} — Atlas Fold SEO`,
       description: meta.description,
       url,
-      siteName: "Atlas Fold",
+      siteName: "Atlas Fold SEO",
       locale: locale === "bg" ? "bg_BG" : "en_US",
       type: "article",
       publishedTime: meta.date,
@@ -84,7 +84,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     },
     twitter: {
       card: "summary_large_image",
-      title: `${meta.title} — Atlas Fold`,
+      title: `${meta.title} — Atlas Fold SEO`,
       description: meta.description,
       images: [image],
     },

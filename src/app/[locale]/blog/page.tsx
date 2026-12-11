@@ -23,7 +23,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const url = `${baseUrl()}/${locale}/${HUB}`;
 
   return {
-    title: `${t("indexTitle")} — Atlas Fold`,
+    title: `${t("indexTitle")} — Atlas Fold SEO`,
     description: t("indexTagline"),
     alternates: {
       canonical: url,
@@ -34,17 +34,17 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       },
     },
     openGraph: {
-      title: `${t("indexTitle")} — Atlas Fold`,
+      title: `${t("indexTitle")} — Atlas Fold SEO`,
       description: t("indexTagline"),
       url,
-      siteName: "Atlas Fold",
+      siteName: "Atlas Fold SEO",
       locale: locale === "bg" ? "bg_BG" : "en_US",
       type: "website",
       images: [{ url: `${baseUrl()}/images/og-image.png`, width: 1200, height: 630 }],
     },
     twitter: {
       card: "summary_large_image",
-      title: `${t("indexTitle")} — Atlas Fold`,
+      title: `${t("indexTitle")} — Atlas Fold SEO`,
       description: t("indexTagline"),
       images: [`${baseUrl()}/images/og-image.png`],
     },

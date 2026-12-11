@@ -58,7 +58,7 @@ export async function buildSeoLandingMetadata(
       title: t("metadataTitle"),
       description: t("metadataDesc"),
       url: `${base}/${locale}/${path}`,
-      siteName: "Atlas Fold",
+      siteName: "Atlas Fold SEO",
       locale: locale === "bg" ? "bg_BG" : "en_US",
       type: "article",
       images: [{ url: ogImage, width: 1200, height: 630, alt: t("metadataTitle") }],
@@ -106,7 +106,7 @@ export async function SeoLandingPage({
     serviceType: t("serviceType"),
     name: t("metadataTitle"),
     description: t("serviceDescription"),
-    provider: { "@type": "LocalBusiness", "@id": `${base}/#business`, name: "Atlas Fold" },
+    provider: { "@type": "LocalBusiness", "@id": `${base}/#business`, name: "Atlas Fold SEO" },
     areaServed: { "@type": "City", name: locale === "bg" ? "София" : "Sofia" },
     url: pageUrl,
   };

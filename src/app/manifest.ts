@@ -2,8 +2,8 @@ import type { MetadataRoute } from "next";
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: "Atlas Fold - Local SEO Sofia",
-    short_name: "Atlas Fold",
+    name: "Atlas Fold SEO - Local SEO Sofia",
+    short_name: "Atlas Fold SEO",
     start_url: "/",
     display: "standalone",
     background_color: "#F5F0EB",

@@ -35,11 +35,11 @@ const nextConfig: NextConfig = {
           destination: `/:locale/${newPath}`,
           statusCode: 301,
         },
-        // Locale-less hits: /local-seo-sofia -> /uslugi/lokalno-seo-sofia
-        // (the proxy attaches the preferred locale on the follow-up request)
+        // Locale-less hits: /local-seo-sofia -> /bg/uslugi/lokalno-seo-sofia
+        // (straight to the Bulgarian page, one hop)
         {
           source: `/${oldPath}`,
-          destination: `/${newPath}`,
+          destination: `/bg/${newPath}`,
           statusCode: 301,
         },
       ],

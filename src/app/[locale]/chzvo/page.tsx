@@ -32,7 +32,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       title: t("metadataTitle"),
       description: t("metadataDesc"),
       url: `${baseUrl}/${locale}/${PATH}`,
-      siteName: "Atlas Fold",
+      siteName: "Atlas Fold SEO",
       locale: locale === "bg" ? "bg_BG" : "en_US",
       type: "article",
       images: [

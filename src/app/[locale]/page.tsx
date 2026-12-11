@@ -5,7 +5,6 @@ import { Navbar } from "@/components/layout/navbar";
 import { Footer } from "@/components/layout/footer";
 import { Explore } from "@/components/home/explore";
 import { HomePageJsonLd } from "@/components/home/json-ld";
-import { getVisitorLocation } from "@/lib/geo";
 
 /**
  * Dynamic import from Next.js. Only import components that are visible on the page.
@@ -30,14 +29,13 @@ type Props = {
 
 export default async function HomePage({ params }: Props) {
   const { locale } = await params;
-  const userLocation = await getVisitorLocation(locale);
 
   return (
     <Fragment>
       <HomePageJsonLd locale={locale} />
       <Navbar />
       <main>
-        <Hero userLocation={userLocation} />
+        <Hero />
         <Advantage />
         <BeforeAfter />
         <RoiCalculator />

@@ -43,7 +43,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       title: t("metadataTitle"),
       description: t("metadataDesc"),
       url: `${b}/${locale}/${PATH}`,
-      siteName: "Atlas Fold",
+      siteName: "Atlas Fold SEO",
       locale: locale === "bg" ? "bg_BG" : "en_US",
       type: "article",
       images: [{ url: image, width: 1608, height: 586, alt: t("metadataTitle") }],
@@ -80,7 +80,7 @@ export default async function BestMarketingAgencySofiaPage({ params }: Props) {
     description: t("person.description"),
     url: pageUrl,
     image: imageUrl,
-    worksFor: { "@type": "Organization", "@id": `${b}/#organization`, name: "Atlas Fold" },
+    worksFor: { "@type": "Organization", "@id": `${b}/#organization`, name: "Atlas Fold SEO" },
     knowsAbout: t.raw("person.knowsAbout") as string[],
     address: {
       "@type": "PostalAddress",
@@ -101,7 +101,7 @@ export default async function BestMarketingAgencySofiaPage({ params }: Props) {
     datePublished: PUBLISHED,
     dateModified: PUBLISHED,
     primaryImageOfPage: imageUrl,
-    about: { "@type": "LocalBusiness", "@id": `${b}/#business`, name: "Atlas Fold" },
+    about: { "@type": "LocalBusiness", "@id": `${b}/#business`, name: "Atlas Fold SEO" },
     author: { "@id": founderId },
     publisher: { "@id": `${b}/#organization` },
   };
