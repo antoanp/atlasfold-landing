@@ -4,6 +4,7 @@ import {
   SeoLandingPage,
   buildSeoLandingMetadata,
 } from "@/components/services/seo-landing-page";
+import { setRequestLocale } from "next-intl/server";
 
 type Props = { params: Promise<{ locale: string }> };
 
@@ -17,5 +18,6 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
 export default async function MarketingAgencyPage({ params }: Props) {
   const { locale } = await params;
+  setRequestLocale(locale);
   return <SeoLandingPage locale={locale} namespace={NAMESPACE} path={PATH} />;
 }

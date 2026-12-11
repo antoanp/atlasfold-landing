@@ -5,6 +5,7 @@ import { Navbar } from "@/components/layout/navbar";
 import { Footer } from "@/components/layout/footer";
 import { Explore } from "@/components/home/explore";
 import { HomePageJsonLd } from "@/components/home/json-ld";
+import { setRequestLocale } from "next-intl/server";
 
 /**
  * Dynamic import from Next.js. Only import components that are visible on the page.
@@ -29,6 +30,7 @@ type Props = {
 
 export default async function HomePage({ params }: Props) {
   const { locale } = await params;
+  setRequestLocale(locale);
 
   return (
     <Fragment>
