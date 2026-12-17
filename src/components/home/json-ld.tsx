@@ -95,7 +95,7 @@ export async function HomePageJsonLd({ locale }: HomePageJsonLdProps) {
           ]
       ).map((name) => ({ "@type": "AdministrativeArea", name })),
     ],
-    sameAs: ["https://www.instagram.com/atlas.fold/"],
+    sameAs: ["https://www.instagram.com/atlasfoldseo/"],
     knowsAbout: [
       "Local SEO",
       "Google Maps ranking",
@@ -178,7 +178,7 @@ export async function HomePageJsonLd({ locale }: HomePageJsonLdProps) {
       areaServed: "BG",
       availableLanguage: ["Bulgarian", "English"],
     },
-    sameAs: ["https://www.instagram.com/atlas.fold/"],
+    sameAs: ["https://www.instagram.com/atlasfoldseo/"],
   };
 
   return (

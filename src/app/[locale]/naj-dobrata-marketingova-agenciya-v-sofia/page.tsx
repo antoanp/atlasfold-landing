@@ -88,7 +88,7 @@ export default async function BestMarketingAgencySofiaPage({ params }: Props) {
       addressLocality: locale === "bg" ? "София" : "Sofia",
       addressCountry: "BG",
     },
-    sameAs: ["https://www.instagram.com/atlas.fold/"],
+    sameAs: ["https://www.instagram.com/atlasfoldseo/"],
     mainEntityOfPage: pageUrl,
   };
 
