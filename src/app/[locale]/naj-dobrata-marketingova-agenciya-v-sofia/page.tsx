@@ -5,7 +5,8 @@ import { getTranslations, setRequestLocale } from "next-intl/server";
 import { Navbar } from "@/components/layout/navbar";
 import { Footer } from "@/components/layout/footer";
 import { LeadCtaSection } from "@/components/lead-capture/lead-cta-section";
-import { paths } from "@/lib/paths";
+import { paths, localePath } from "@/lib/paths";
+import { googleProfile } from "@/lib/google-profile";
 
 type Props = { params: Promise<{ locale: string }> };
 
@@ -16,6 +17,7 @@ const PUBLISHED = "2026-10-08";
 type Stat = { label: string; before: string; after: string };
 type Question = { title: string; body: string };
 type LinkItem = { label: string; href: string };
+type ServiceItem = { label: string; body: string; href: string };
 
 const h2 = "font-display text-2xl font-extrabold text-text-primary lg:text-3xl";
 const body = "font-body text-base leading-relaxed text-text-secondary";
@@ -62,6 +64,8 @@ export default async function BestMarketingAgencySofiaPage({ params }: Props) {
   const { locale } = await params;
   setRequestLocale(locale);
   const t = await getTranslations({ locale, namespace: NAMESPACE });
+  const tExplore = await getTranslations({ locale, namespace: "homeExplore" });
+  const tFooter = await getTranslations({ locale, namespace: "footer" });
   const b = base();
   const pageUrl = `${b}/${locale}/${PATH}`;
   const imageUrl = `${b}${t("image.src")}`;
@@ -70,6 +74,12 @@ export default async function BestMarketingAgencySofiaPage({ params }: Props) {
   const stats = t.raw("stats.items") as Stat[];
   const questions = t.raw("questions.items") as Question[];
   const related = t.raw("related.items") as LinkItem[];
+  const services = t.raw("services.items") as ServiceItem[];
+  const districts = tExplore.raw("areas.items") as LinkItem[];
+  const rating = new Intl.NumberFormat(locale, {
+    minimumFractionDigits: 1,
+    maximumFractionDigits: 1,
+  }).format(googleProfile.rating);
 
   const personSchema = {
     "@context": "https://schema.org",
@@ -153,6 +163,17 @@ export default async function BestMarketingAgencySofiaPage({ params }: Props) {
 
             <div className={`mt-6 space-y-4 ${body}`}>
               <p className="text-lg font-semibold text-text-primary">{t("intro")}</p>
+              <p>
+                <a
+                  href={googleProfile.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="font-semibold text-accent hover:underline"
+                >
+                  <span aria-hidden="true">★ </span>
+                  {t("proof.label", { rating, count: googleProfile.reviewCount })}
+                </a>
+              </p>
             </div>
 
             <figure className="mt-10 overflow-hidden rounded-2xl border border-gray-100 bg-card shadow-sm">
@@ -197,11 +218,68 @@ export default async function BestMarketingAgencySofiaPage({ params }: Props) {
             </section>
 
             <section className="mt-14">
+              <h2 className={h2}>{t("services.title")}</h2>
+              <p className={`mt-6 ${body}`}>{t("services.intro")}</p>
+              <ul className="mt-6 grid gap-4 md:grid-cols-2">
+                {services.map((item) => (
+                  <li key={item.href} className="rounded-2xl border border-gray-100 bg-card p-6 shadow-sm">
+                    <h3 className="font-display text-lg font-bold text-text-primary">
+                      <Link href={`/${locale}${item.href}`} className="hover:underline">
+                        {item.label}
+                      </Link>
+                    </h3>
+                    <p className="mt-2 font-body text-sm leading-relaxed text-text-secondary">{item.body}</p>
+                  </li>
+                ))}
+              </ul>
+            </section>
+
+            <section className="mt-14">
+              <h2 className={h2}>{t("districts.title")}</h2>
+              <p className={`mt-6 ${body}`}>{t("districts.intro")}</p>
+              <ul className="mt-4 flex flex-wrap gap-2">
+                {districts.map((item) => (
+                  <li key={item.href}>
+                    <Link
+                      href={`/${locale}${item.href}`}
+                      className="inline-flex items-center rounded-full border border-gray-200 bg-white px-4 py-2 font-body text-sm text-text-primary transition-colors hover:bg-gray-50"
+                    >
+                      {item.label}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+              <p className="mt-4">
+                <Link
+                  href={localePath(locale, paths.areas.hub)}
+                  className="font-body text-sm font-semibold text-accent hover:underline"
+                >
+                  {tExplore("areas.hubLabel")}
+                </Link>
+              </p>
+            </section>
+
+            <section className="mt-14">
               <h2 className={h2}>{t("verify.title")}</h2>
               <p className={`mt-6 ${body}`}>{t("verify.body")}</p>
             </section>
 
-            <LeadCtaSection namespace={NAMESPACE} className="mt-14" />
+            <LeadCtaSection namespace={NAMESPACE} className="mt-14">
+              <address className="mx-auto mt-6 space-y-1 font-body text-sm not-italic leading-relaxed text-text-secondary">
+                <p>
+                  {tFooter("nap.city")}, {tFooter("nap.country")}
+                </p>
+                <p>
+                  <a
+                    href={`tel:${tFooter("nap.phone").replace(/\s/g, "")}`}
+                    className="text-accent hover:underline"
+                  >
+                    {tFooter("nap.phone")}
+                  </a>
+                </p>
+                <p className="font-medium text-text-primary">{tFooter("nap.hours")}</p>
+              </address>
+            </LeadCtaSection>
 
             <section className="mt-14 border-t border-gray-200 pt-10">
               <h2 className="font-display text-lg font-bold text-text-primary">{t("related.title")}</h2>

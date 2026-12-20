@@ -4215,6 +4215,39 @@
         }
       ]
     },
+    "proof": {
+      "label": "Google: {rating} from {count, plural, one {# review} other {# reviews}}"
+    },
+    "services": {
+      "title": "What the work covers",
+      "intro": "Three parts of local SEO for small and mid-sized businesses in Sofia: the Google Business Profile, the website and citations.",
+      "items": [
+        {
+          "label": "Local SEO",
+          "body": "Optimization of the Google Business Profile, the website and citations for better visibility in Google Maps, with no ad budget.",
+          "href": "/uslugi/lokalno-seo-sofia"
+        },
+        {
+          "label": "SEO optimization",
+          "body": "Google Business Profile, on-page SEO and citations for local businesses in Sofia, with no pay per click.",
+          "href": "/uslugi/seo-optimizaciya-sofia"
+        },
+        {
+          "label": "Google Maps ranking",
+          "body": "A clear process for better Google Maps ranking, with realistic expectations after an audit.",
+          "href": "/uslugi/google-maps-klasirane-sofia"
+        },
+        {
+          "label": "Citation building",
+          "body": "A consistent NAP across 40+ directories and removal of duplicate listings.",
+          "href": "/uslugi/izgrazhdane-citacii-sofia"
+        }
+      ]
+    },
+    "districts": {
+      "title": "Districts of Sofia we work in",
+      "intro": "Pages for the districts we work in:"
+    },
     "verify": {
       "title": "Don’t take our word for it",
       "body": "We apply the same methods to Atlas Fold SEO’s own Google Maps profile. If you are looking for the best marketing agency in Sofia, ask for a free video audit and compare what we see in your profile, your website and your top 3 competitors."
