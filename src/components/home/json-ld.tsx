@@ -1,5 +1,7 @@
 import { getTranslations } from "next-intl/server";
 
+import { googleProfile } from "@/lib/google-profile";
+
 type HomePageJsonLdProps = {
   locale: string;
 };
@@ -47,7 +49,7 @@ export async function HomePageJsonLd({ locale }: HomePageJsonLdProps) {
       latitude: 42.663928011509284,
       longitude: 23.383548712427974,
     },
-    hasMap: "https://maps.app.goo.gl/ynCKiC9FJ1ockwUs8",
+    hasMap: googleProfile.url,
     areaServed: [
       { "@type": "City", name: locale === "bg" ? "София" : "Sofia" },
       ...(locale === "bg"
