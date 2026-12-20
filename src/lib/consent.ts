@@ -3,7 +3,7 @@
  * GA4 loads only after the visitor accepts (Google Consent Mode "basic"):
  * no Google Analytics request and no _ga cookie before "Accept".
  */
-export const GA_MEASUREMENT_ID = process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID ?? "";
+export const GA_MEASUREMENT_ID = process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID ?? "G-R1MHTXENXH";
 
 export const CONSENT_KEY = "af-cookie-consent";
 export const CONSENT_EVENT = "af-consent-change";
