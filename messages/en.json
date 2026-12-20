@@ -313,7 +313,8 @@
     "links": {
       "terms": "Terms of Service",
       "privacy": "Privacy Policy",
-      "cookie": "Cookie Policy"
+      "cookie": "Cookie Policy",
+      "cookieSettings": "Cookie settings"
     },
     "serviceAreas": {
       "title": "Service Areas in Sofia",
@@ -611,19 +612,19 @@
   },
   "cookiePage": {
     "metadataTitle": "Cookie Policy | Atlas Fold SEO",
-    "metadataDesc": "Atlas Fold SEO Cookie Policy - we use Vercel Analytics, which is cookieless. No tracking cookies are set on this website.",
+    "metadataDesc": "Atlas Fold SEO Cookie Policy - Vercel Analytics works without cookies, and Google Analytics sets cookies only with your consent.",
     "backToHome": "Back to home",
-    "lastUpdated": "Last updated: March 2026",
+    "lastUpdated": "Last updated: December 2026",
     "title": "Cookie Policy",
-    "intro": "This Cookie Policy explains how Atlas Fold SEO uses - or more accurately, does <italic>not</italic> use - cookies on the <highlight>atlasfold.com</highlight> website.",
+    "intro": "This Cookie Policy explains which cookies Atlas Fold SEO uses on <highlight>atlasfold.com</highlight> and how you decide whether to accept them.",
     "section1": {
       "title": "1. What Are Cookies?",
       "p1": "Cookies are small text files placed on your device by a website to store information about your visit - typically used for analytics, advertising, and session management."
     },
     "section2": {
-      "title": "2. We Don't Use Tracking Cookies",
-      "highlightTitle": "✓ No tracking cookies are set on this website.",
-      "highlightDesc": "We do not use Google Analytics, Meta Pixel, or any other cookie-based tracking tools.",
+      "title": "2. Analytics: cookies only with your consent",
+      "highlightTitle": "✓ Analytics cookies are set only after you consent.",
+      "highlightDesc": "Google Analytics loads only if you click “Accept” in the cookie banner. We do not use Meta Pixel or advertising cookies.",
       "p1": "This website uses <highlight>Vercel Analytics</highlight> and <highlight>Vercel Speed Insights</highlight> to understand page performance and visitor trends. Both tools are <highlight>cookieless by design</highlight> - they use server-side edge data and aggregate metrics without setting any cookies or fingerprinting individual users.",
       "p2": "Vercel Analytics does not:",
       "items": [
@@ -632,15 +633,16 @@
         "Track users across different websites or sessions over time",
         "Use IP addresses for individual identification"
       ],
-      "p3": "You can read more about Vercel's privacy model at <vercelLink>vercel.com/docs/analytics/privacy-policy</vercelLink>."
+      "p3": "You can read more about Vercel's privacy model at <vercelLink>vercel.com/docs/analytics/privacy-policy</vercelLink>.",
+      "p4": "If you accept, <highlight>Google Analytics 4</highlight> sets the _ga cookie and a _ga_ cookie named after the site's ID (kept for up to 2 years) to count visits and where they come from. Google's advertising features stay off. You can change your choice at any time with “Cookie settings” at the bottom of every page; if you decline, the Google Analytics cookies are deleted. More on Google's cookies: <googleLink>policies.google.com/technologies/cookies</googleLink>."
     },
     "section3": {
       "title": "3. Embedded Content",
-      "p1": "Our website embeds a <highlight>Google Maps iframe</highlight> in the footer to show our location. When this iframe loads, Google may set its own cookies on your device in accordance with Google's privacy policy. This is the only third-party element present on the site that may involve cookies. You can review Google's cookie practices at <googleLink>policies.google.com/technologies/cookies</googleLink>."
+      "p1": "Our website embeds a <highlight>Google Maps iframe</highlight> in the footer to show our location. When this iframe loads, Google may set its own cookies on your device in accordance with Google's privacy policy. Apart from Google Analytics, which loads only with your consent (section 2), this is the only third-party element present on the site that may involve cookies. You can review Google's cookie practices at <googleLink>policies.google.com/technologies/cookies</googleLink>."
     },
     "section4": {
-      "title": "4. Your Browser Controls",
-      "p1": "Even though we don't set tracking cookies, you always have full control via your browser settings. You can view, block, or delete any cookies stored by any website through your browser's privacy or security settings."
+      "title": "4. Changing Your Choice",
+      "p1": "You can change your Google Analytics choice at any time with “Cookie settings” at the bottom of the site. You also always have full control through your browser settings: you can view, block or delete cookies from any website in its privacy or security settings."
     },
     "section5": {
       "title": "5. Contact",
@@ -4291,5 +4293,11 @@
         "Google Business Profile optimisation"
       ]
     }
+  },
+  "cookieConsent": {
+    "label": "Cookie consent",
+    "text": "We use Google Analytics to understand how visitors use the site. These cookies are set only if you accept them. <policyLink>Cookie Policy</policyLink>",
+    "accept": "Accept",
+    "decline": "Decline"
   }
 }

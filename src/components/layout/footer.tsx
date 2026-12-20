@@ -2,6 +2,8 @@ import Link from "next/link";
 import { useTranslations, useLocale } from "next-intl";
 import { paths, localePath } from "@/lib/paths";
 import { LocaleSwitcher } from "@/components/layout/locale-switcher";
+import { CookieSettingsButton } from "@/components/consent/cookie-settings-button";
+import { GA_MEASUREMENT_ID } from "@/lib/consent";
 
 type FooterProps = {
   localeAlternates?: Record<string, string | undefined>;
@@ -182,6 +184,9 @@ export function Footer({ localeAlternates }: FooterProps = {}) {
             >
               {t("links.cookie")}
             </Link>
+            {GA_MEASUREMENT_ID && (
+              <CookieSettingsButton className="hover:text-text-primary" />
+            )}
           </div>
           <div className="flex flex-col items-center gap-3 sm:flex-row sm:gap-6">
             <LocaleSwitcher alternates={localeAlternates} />

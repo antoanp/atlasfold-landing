@@ -173,6 +173,9 @@ export default async function CookiePage({ params }: Props) {
             <p className="mt-4 font-body leading-relaxed text-text-secondary">
               {t.rich("section2.p3", richTags)}
             </p>
+            <p className="mt-4 font-body leading-relaxed text-text-secondary">
+              {t.rich("section2.p4", richTags)}
+            </p>
           </section>
 
           {/* 3 */}

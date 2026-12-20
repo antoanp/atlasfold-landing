@@ -11,6 +11,10 @@ import "../globals.css";
 import { Analytics } from "@vercel/analytics/next";
 // Vercel Speed Insights
 import { SpeedInsights } from "@vercel/speed-insights/next";
+// Google Analytics 4, loaded only after cookie consent
+import { GoogleAnalytics } from "@/components/consent/google-analytics";
+import { CookieBanner } from "@/components/consent/cookie-banner";
+import { GA_MEASUREMENT_ID } from "@/lib/consent";
 
 const syne = Syne({
   subsets: ["latin", "latin-ext"],
@@ -123,7 +127,11 @@ export default async function LocaleLayout({ children, params }: Props) {
       >
         <NextIntlClientProvider locale={locale} messages={messages}>
           <LeadCaptureProvider>{children}</LeadCaptureProvider>
+          {GA_MEASUREMENT_ID && <CookieBanner />}
         </NextIntlClientProvider>
+        {GA_MEASUREMENT_ID && (
+          <GoogleAnalytics measurementId={GA_MEASUREMENT_ID} />
+        )}
         <Analytics />
         <SpeedInsights />
       </body>
