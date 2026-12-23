@@ -99,6 +99,13 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       index: true,
       follow: true,
     },
+    // Ownership check of the Atlas Fold SEO profile in ChatGPT Business Hub
+    verification: {
+      other: {
+        "business-profile-verification":
+          "bQ23PdjPOdptRPDHMdRHXIDpww2REacaUU-Zis43leM",
+      },
+    },
   };
 }
 
