@@ -6,5 +6,5 @@
 export const googleProfile = {
   url: "https://www.google.com/maps?cid=16111105776540030900",
   rating: 5,
-  reviewCount: 11,
+  reviewCount: 13,
 } as const;
