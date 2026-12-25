@@ -472,6 +472,16 @@ export default async function LocalSeoSofiaPage({ params }: Props) {
               </p>
             </section>
 
+            <p className="mt-10 font-body text-base leading-relaxed text-text-secondary">
+              {t("chainLink.text")}{" "}
+              <Link
+                href={localePath(locale, paths.services.chainSeo)}
+                className="font-semibold text-accent hover:underline"
+              >
+                {t("chainLink.label")}
+              </Link>
+            </p>
+
             {/* FAQ */}
             <section className="mt-14">
               <h2 className="font-display text-2xl font-extrabold text-text-primary lg:text-3xl">

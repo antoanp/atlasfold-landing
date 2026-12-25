@@ -120,6 +120,12 @@ export function Footer({ localeAlternates }: FooterProps = {}) {
               >
                 {t("services.googleAds")}
               </Link>
+              <Link
+                href={localePath(locale, paths.services.chainSeo)}
+                className="hover:text-text-primary"
+              >
+                {t("services.chainSeo")}
+              </Link>
             </nav>
           </div>
 

@@ -8,7 +8,7 @@ import { paths, localePath } from "@/lib/paths";
 export function Faq() {
   const t = useTranslations("faq");
   const locale = useLocale();
-  const questions = ["q1", "q2", "q3", "q4", "q5"] as const;
+  const questions = ["q1", "q2", "q3", "q4", "q5", "q9"] as const;
 
   return (
     <SectionWrapper id="faq">

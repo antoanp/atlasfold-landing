@@ -180,7 +180,7 @@
       },
       "q3": {
         "question": "What makes your SEO agency stand out from others in Sofia?",
-        "answer": "Atlas Fold SEO is an SEO agency in Sofia specialising in local SEO and Google Maps ranking. The first 90 days come with a money-back guarantee - you will see the exact terms in the video. The guarantee applies when all three months are paid on time."
+        "answer": "Atlas Fold SEO is an SEO agency in Sofia specialising in local SEO and Google Maps ranking. The first 90 days come with a money-back guarantee - you will see the exact terms in the video. The guarantee applies when all three months are paid on time. The guarantee is for a business with one location. The terms for chains are on the page for chains."
       },
       "q4": {
         "question": "What is the difference between SEO and Google Ads?",
@@ -201,6 +201,10 @@
       "q8": {
         "question": "How can we get started?",
         "answer": "Fill out the free video audit form and we will get back to you within 24 hours. Or simply call us directly."
+      },
+      "q9": {
+        "question": "Do you work with chains that have several locations?",
+        "answer": "Yes. Chains have their own page with the scope, the price and the terms."
       }
     }
   },
@@ -386,7 +390,8 @@
       "seoServices": "SEO Services",
       "seoAgency": "SEO Agency",
       "bestAgency": "Best Marketing Agency in Sofia",
-      "googleAds": "Google Ads Management"
+      "googleAds": "Google Ads Management",
+      "chainSeo": "Local SEO for Chains"
     },
     "copyright": "© 2026 Atlas Fold SEO. All rights reserved.",
     "email": "antoan@atlasfold.com"
@@ -2050,7 +2055,11 @@
       ]
     },
     "serviceType": "Local SEO Optimization in Sofia",
-    "serviceDescription": "Local SEO service for Sofia businesses - Google Business Profile optimization, citation building, on-page SEO and Google Maps ranking, with a guarantee measured on day 90."
+    "serviceDescription": "Local SEO service for Sofia businesses - Google Business Profile optimization, citation building, on-page SEO and Google Maps ranking, with a guarantee measured on day 90.",
+    "chainLink": {
+      "text": "Do you have several locations?",
+      "label": "See local SEO for chains →"
+    }
   },
   "googleMapsRankingPage": {
     "metadataTitle": "SEO Optimization Sofia for Google Maps Rankings | Atlas Fold SEO",
@@ -2246,7 +2255,11 @@
       ]
     },
     "serviceType": "Google Maps Ranking and Local SEO in Sofia",
-    "serviceDescription": "SEO optimization service in Sofia focused on Top 3 Google Maps rankings through Google Business Profile optimization, on-page SEO, local citations, review growth, and ongoing competitor-aware maintenance."
+    "serviceDescription": "SEO optimization service in Sofia focused on Top 3 Google Maps rankings through Google Business Profile optimization, on-page SEO, local citations, review growth, and ongoing competitor-aware maintenance.",
+    "chainLink": {
+      "text": "Do you have several locations?",
+      "label": "See local SEO for chains →"
+    }
   },
   "citationBuildingSofiaPage": {
     "metadataTitle": "Citation Building in Sofia - NAP Consistency for Local SEO | Atlas Fold SEO",
@@ -3375,6 +3388,139 @@
     },
     "serviceType": "Google Ads management",
     "serviceDescription": "Google Ads (Search) management for local businesses in Sofia: one campaign for the service, enquiry tracking and a weekly report. 150 € a month, with the ad budget paid directly to Google."
+  },
+  "chainSeoPage": {
+    "metadataTitle": "Local SEO for multi-location chains - Atlas Fold SEO",
+    "metadataDesc": "We set up and maintain the Google profiles of every location in your chain: consistent names and categories, weekly posts and a reply to every review.",
+    "breadcrumb": {
+      "home": "Home",
+      "services": "Services",
+      "current": "Local SEO for Chains"
+    },
+    "badge": "Local SEO for chains",
+    "headline": "Local SEO for chains:",
+    "headlineAccent": "every location visible in Google Maps",
+    "subheadline": "We set up and maintain the Google profiles of every location in your chain, at one price per location per month.",
+    "serviceType": "Local SEO for chains",
+    "serviceDescription": "Optimisation and upkeep of the Google Business Profiles of every location in a chain: names and categories, services, opening hours, weekly posts, review replies, a page for each location and online directories.",
+    "areaServedCountry": "Bulgaria",
+    "hook": [
+      "When a chain has many locations, their Google profiles rarely look like profiles of the same brand. The names differ, reviews stay unanswered, and promotions appear on Facebook but not in Google Maps.",
+      "Atlas Fold SEO takes over the profiles of every location: we set them up the same way and maintain them every week. We work month to month, at one price per location."
+    ],
+    "sections": [
+      {
+        "title": "What happens to Google profiles when there are many locations",
+        "paragraphs": [
+          "These are the four things we find most often when we look at the profiles of a chain with many locations."
+        ],
+        "cards": [
+          {
+            "title": "Locations carry different names",
+            "body": "One location is listed under the brand name alone, another under the name and the city, a third under an old name. To Google these are different businesses, and the customer is not sure they have found the right place."
+          },
+          {
+            "title": "Reviews stay unanswered",
+            "body": "With many locations nobody has time to reply to every review. A review without a reply, especially a bad one, is the first thing the next customer sees."
+          },
+          {
+            "title": "Promotions are missing from Google",
+            "body": "Promotions are posted on Facebook and Instagram, but not as posts on the Google profile. A person searching in Google Maps does not see them."
+          },
+          {
+            "title": "The profile leads to the homepage",
+            "body": "The profiles of the locations point to the homepage of the site, not to the page of that location. The customer has to look for the address and the opening hours alone."
+          }
+        ]
+      },
+      {
+        "title": "What we do for every location",
+        "items": [
+          "The Google profile: name, categories, services, opening hours and description, set up the same way for all locations",
+          "A post on the Google profile every week",
+          "A reply to every review",
+          "The text and technical description for the location's page on your website",
+          "Online directories: the same name, address and phone number everywhere",
+          "A check of whether ChatGPT and Gemini mention the location"
+        ]
+      },
+      {
+        "title": "How we measure the result",
+        "paragraphs": [
+          "Before the start we make a map of the positions in Google Maps for every location, and on day 90 the same map, so we can compare.",
+          "Google needs between 60 and 90 days to reflect the changes, which is why we compare on day 90."
+        ]
+      },
+      {
+        "title": "Price and terms",
+        "items": [
+          "The price is 180 euro per location per month, with no setup fee and no lock-in.",
+          "The price falls with each next group: the first 10 locations are 180 euro a month each, locations 11 to 30 are 150 euro each, and locations 31 to 60 are 120 euro each.",
+          "We work month to month, and if you decide to stop, 30 days' notice is enough.",
+          "Payment is every month in advance, on a proforma, with an invoice after the payment. Work starts after the first month is paid - this is the same for every client."
+        ]
+      },
+      {
+        "title": "How we start",
+        "paragraphs": [
+          "Four things are needed to start:"
+        ],
+        "items": [
+          "A list of the locations",
+          "Manager access to their Google profiles",
+          "The name of the person who makes the decision",
+          "A start date"
+        ]
+      }
+    ],
+    "faq": {
+      "title": "Local SEO for chains - frequently asked",
+      "titleAccent": "questions.",
+      "items": {
+        "q1": {
+          "question": "Do you work with chains of more than 10 locations?",
+          "answer": "Yes. The price falls with the number of locations, and for more than 60 locations we quote separately."
+        },
+        "q2": {
+          "question": "Is there a guarantee?",
+          "answer": "The money-back guarantee is for a business with one location and one phrase. With several locations we work with no lock-in: you pay month to month, you see the maps for every location before the start and on day 90, and you can stop with 30 days' notice."
+        },
+        "q3": {
+          "question": "When do the changes show?",
+          "answer": "Google needs between 60 and 90 days to reflect the changes."
+        },
+        "q4": {
+          "question": "Who publishes the changes on our website?",
+          "answer": "We prepare the text and the technical description for the page of every location, and your web partner publishes them."
+        },
+        "q5": {
+          "question": "Do we pay for ads?",
+          "answer": "No. This is your place in Google Maps, with no payment per click."
+        }
+      }
+    },
+    "contactCta": {
+      "title": "Do you run a chain with",
+      "titleAccent": "many locations?",
+      "body": "Call or write. We will agree which locations come first and when we can start."
+    },
+    "related": {
+      "title": "Related services",
+      "items": [
+        {
+          "label": "Local SEO in Sofia",
+          "href": "/uslugi/lokalno-seo-sofia"
+        },
+        {
+          "label": "Google Maps Ranking in Sofia",
+          "href": "/uslugi/google-maps-klasirane-sofia"
+        },
+        {
+          "label": "Citation Building in Sofia",
+          "href": "/uslugi/izgrazhdane-citacii-sofia"
+        }
+      ]
+    }
   },
   "sredetsAreaPage": {
     "metadataTitle": "Local SEO in Central Sofia (Sredets) | Atlas Fold SEO",

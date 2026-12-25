@@ -11,7 +11,8 @@ type Namespace =
   | "seoAgencyPage"
   | "googleAdsPage"
   | "internetMarketingPage"
-  | "marketingAgencyPage";
+  | "marketingAgencyPage"
+  | "chainSeoPage";
 
 type Card = { title: string; body: string };
 type Section = {
@@ -92,7 +93,13 @@ export async function SeoLandingPage({
 
   const sections = t.raw("sections") as Section[];
   const related = t.raw("related.items") as LinkItem[];
-  const areaLinks = t.raw("localReferences.links") as LinkItem[];
+  const hasLocalReferences = t.has("localReferences.title");
+  const areaLinks = hasLocalReferences
+    ? (t.raw("localReferences.links") as LinkItem[])
+    : [];
+  const faqKeys = FAQ_KEYS.filter((key) =>
+    t.has(`faq.items.${key}.question`),
+  );
   const hook = t.raw("hook") as string[];
   const hasImage = t.has("imageSrc");
   const hasContactCta = t.has("contactCta.title");
@@ -107,14 +114,16 @@ export async function SeoLandingPage({
     name: t("metadataTitle"),
     description: t("serviceDescription"),
     provider: { "@type": "LocalBusiness", "@id": `${base}/#business`, name: "Atlas Fold SEO" },
-    areaServed: { "@type": "City", name: locale === "bg" ? "София" : "Sofia" },
+    areaServed: t.has("areaServedCountry")
+      ? { "@type": "Country", name: t("areaServedCountry") }
+      : { "@type": "City", name: locale === "bg" ? "София" : "Sofia" },
     url: pageUrl,
   };
 
   const faqSchema = {
     "@context": "https://schema.org",
     "@type": "FAQPage",
-    mainEntity: FAQ_KEYS.map((key) => ({
+    mainEntity: faqKeys.map((key) => ({
       "@type": "Question",
       name: t(`faq.items.${key}.question`),
       acceptedAnswer: { "@type": "Answer", text: t(`faq.items.${key}.answer`) },
@@ -233,20 +242,22 @@ export async function SeoLandingPage({
               </section>
             ))}
 
-            <section className="mt-14">
-              <h2 className={h2}>{t("localReferences.title")}</h2>
-              <div className={`mt-6 space-y-4 ${body}`}>
-                <p>{t("localReferences.p1")}</p>
-                <p>{t("localReferences.p2")}</p>
-                <p className="flex flex-wrap gap-x-4 gap-y-2">
-                  {areaLinks.map((l) => (
-                    <Link key={l.href} href={`/${locale}${l.href}`} className="font-semibold text-accent hover:underline">
-                      {l.label}
-                    </Link>
-                  ))}
-                </p>
-              </div>
-            </section>
+            {hasLocalReferences && (
+              <section className="mt-14">
+                <h2 className={h2}>{t("localReferences.title")}</h2>
+                <div className={`mt-6 space-y-4 ${body}`}>
+                  <p>{t("localReferences.p1")}</p>
+                  <p>{t("localReferences.p2")}</p>
+                  <p className="flex flex-wrap gap-x-4 gap-y-2">
+                    {areaLinks.map((l) => (
+                      <Link key={l.href} href={`/${locale}${l.href}`} className="font-semibold text-accent hover:underline">
+                        {l.label}
+                      </Link>
+                    ))}
+                  </p>
+                </div>
+              </section>
+            )}
 
             <section className="mt-14">
               <h2 className={h2}>
@@ -254,7 +265,7 @@ export async function SeoLandingPage({
                 <span className="font-accent italic">{t("faq.titleAccent")}</span>
               </h2>
               <div className="mt-6 space-y-4">
-                {FAQ_KEYS.map((key) => (
+                {faqKeys.map((key) => (
                   <details key={key} className="group rounded-2xl border border-gray-100 bg-card p-6 shadow-sm">
                     <summary className="cursor-pointer list-none font-display text-base font-bold text-text-primary">
                       {t(`faq.items.${key}.question`)}

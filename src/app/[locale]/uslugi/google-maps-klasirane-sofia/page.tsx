@@ -408,6 +408,16 @@ export default async function GoogleMapsRankingSofiaPage({ params }: Props) {
               </div>
             </section>
 
+            <p className="mt-10 font-body text-base leading-relaxed text-text-secondary">
+              {t("chainLink.text")}{" "}
+              <Link
+                href={localePath(locale, paths.services.chainSeo)}
+                className="font-semibold text-accent hover:underline"
+              >
+                {t("chainLink.label")}
+              </Link>
+            </p>
+
             <LeadCtaSection namespace="googleMapsRankingPage" className="mt-14" />
 
             <section className="mt-14 border-t border-gray-200 pt-10">

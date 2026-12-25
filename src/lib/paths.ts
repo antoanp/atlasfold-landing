@@ -19,6 +19,7 @@ export const paths = {
     seoServices: "uslugi/seo-uslugi-sofia",
     seoAgency: "uslugi/seo-agenciya-sofia",
     googleAds: "uslugi/google-ads-reklama-sofia",
+    chainSeo: "uslugi/lokalno-seo-za-verigi",
   },
   areas: {
     hub: "rayoni",
