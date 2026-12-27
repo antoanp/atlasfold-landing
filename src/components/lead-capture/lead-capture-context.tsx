@@ -35,7 +35,7 @@ export function LeadCaptureProvider({ children }: { children: ReactNode }) {
         onOpenChange={setDialogOpen}
       />
       <Suspense fallback={null}>
-        <BookingParamHandler onOpenDialog={() => setDialogOpen(true)} />
+        <BookingParamHandler onOpenDialog={openLeadCapture} />
       </Suspense>
     </LeadCaptureContext.Provider>
   );

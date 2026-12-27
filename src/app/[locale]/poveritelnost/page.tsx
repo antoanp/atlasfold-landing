@@ -216,6 +216,9 @@ export default async function PrivacyPage({ params }: Props) {
             <p className="font-body leading-relaxed text-text-secondary">
               {t("section6.p1")}
             </p>
+            <p className="mt-4 font-body leading-relaxed text-text-secondary">
+              {t("section6.p2")}
+            </p>
           </section>
 
           {/* 7 */}

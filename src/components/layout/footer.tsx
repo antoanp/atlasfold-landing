@@ -3,7 +3,7 @@ import { useTranslations, useLocale } from "next-intl";
 import { paths, localePath } from "@/lib/paths";
 import { LocaleSwitcher } from "@/components/layout/locale-switcher";
 import { CookieSettingsButton } from "@/components/consent/cookie-settings-button";
-import { GA_MEASUREMENT_ID } from "@/lib/consent";
+import { HAS_OPTIONAL_COOKIES } from "@/lib/consent";
 
 type FooterProps = {
   localeAlternates?: Record<string, string | undefined>;
@@ -190,7 +190,7 @@ export function Footer({ localeAlternates }: FooterProps = {}) {
             >
               {t("links.cookie")}
             </Link>
-            {GA_MEASUREMENT_ID && (
+            {HAS_OPTIONAL_COOKIES && (
               <CookieSettingsButton className="hover:text-text-primary" />
             )}
           </div>

@@ -472,7 +472,7 @@
     "metadataTitle": "Privacy Policy | Atlas Fold SEO",
     "metadataDesc": "Atlas Fold SEO Privacy Policy - what personal data we collect, how it is stored in Notion, your rights under GDPR, and how to request deletion.",
     "backToHome": "Back to home",
-    "lastUpdated": "Last updated: March 2026",
+    "lastUpdated": "Last updated: December 2026",
     "title": "Privacy Policy",
     "intro": "Atlas Fold SEO (\"we\", \"us\", \"our\") is committed to protecting your personal data. This Privacy Policy explains what information we collect, how we use it, where it is stored, and what rights you have under the General Data Protection Regulation (GDPR) and applicable Bulgarian law.",
     "section1": {
@@ -515,7 +515,8 @@
     },
     "section6": {
       "title": "6. Data Sharing & Third Parties",
-      "p1": "We do not sell, rent, or share your personal data with any third parties for marketing or commercial purposes. Your data is never used for advertising targeting or sold to data brokers."
+      "p1": "We do not sell, rent, or share your personal data with any third parties for marketing or commercial purposes. Your data is never used for advertising targeting or sold to data brokers.",
+      "p2": "The only exception is with your consent: if you accept analytics or advertising cookies, Google receives data about your visit (for example pages visited, IP address, browser details and an identifier from a cookie or from an ad you clicked) so that we can count visits and whether an ad led to an enquiry. The legal basis is your consent (Art. 6(1)(a) GDPR), which you can withdraw at any time with “Cookie settings” at the bottom of the site. The details you enter in the form are not sent to Google."
     },
     "section7": {
       "title": "7. Data Retention",
@@ -617,7 +618,7 @@
   },
   "cookiePage": {
     "metadataTitle": "Cookie Policy | Atlas Fold SEO",
-    "metadataDesc": "Atlas Fold SEO Cookie Policy - Vercel Analytics works without cookies, and Google Analytics sets cookies only with your consent.",
+    "metadataDesc": "Atlas Fold SEO Cookie Policy - Vercel Analytics works without cookies, and Google Analytics and Google Ads set cookies only with your consent.",
     "backToHome": "Back to home",
     "lastUpdated": "Last updated: December 2026",
     "title": "Cookie Policy",
@@ -627,9 +628,9 @@
       "p1": "Cookies are small text files placed on your device by a website to store information about your visit - typically used for analytics, advertising, and session management."
     },
     "section2": {
-      "title": "2. Analytics: cookies only with your consent",
-      "highlightTitle": "✓ Analytics cookies are set only after you consent.",
-      "highlightDesc": "Google Analytics loads only if you click “Accept” in the cookie banner. We do not use Meta Pixel or advertising cookies.",
+      "title": "2. Analytics and advertising: cookies only with your consent",
+      "highlightTitle": "✓ Analytics and advertising cookies are set only after you consent.",
+      "highlightDesc": "Google Analytics and Google Ads load only if you accept them in the cookie banner. You can accept one and decline the other. We do not use Meta Pixel.",
       "p1": "This website uses <highlight>Vercel Analytics</highlight> and <highlight>Vercel Speed Insights</highlight> to understand page performance and visitor trends. Both tools are <highlight>cookieless by design</highlight> - they use server-side edge data and aggregate metrics without setting any cookies or fingerprinting individual users.",
       "p2": "Vercel Analytics does not:",
       "items": [
@@ -639,15 +640,17 @@
         "Use IP addresses for individual identification"
       ],
       "p3": "You can read more about Vercel's privacy model at <vercelLink>vercel.com/docs/analytics/privacy-policy</vercelLink>.",
-      "p4": "If you accept, <highlight>Google Analytics 4</highlight> sets the _ga cookie and a _ga_ cookie named after the site's ID (kept for up to 2 years) to count visits and where they come from. Google's advertising features stay off. You can change your choice at any time with “Cookie settings” at the bottom of every page; if you decline, the Google Analytics cookies are deleted. More on Google's cookies: <googleLink>policies.google.com/technologies/cookies</googleLink>."
+      "p4": "If you accept analytics cookies, <highlight>Google Analytics 4</highlight> sets the _ga cookie and a _ga_ cookie named after the site's ID (kept for up to 2 years) to count visits, where they come from and how many forms are sent. The advertising features of Google Analytics stay off.",
+      "p5": "If you accept advertising cookies, <highlight>Google Ads</highlight> sets cookies whose names start with _gcl_ (kept for 90 days) to count whether a sent form came from one of our Google ads. Google may also set its own IDE cookie (kept for 13 months). We do not use this data for personalised ads.",
+      "p6": "The details you enter in the form are not sent to Google. You can change your choice at any time with “Cookie settings” at the bottom of every page; if you decline, the cookies that Google Analytics and Google Ads have set for atlasfold.com are deleted. More on Google's cookies: <googleLink>policies.google.com/technologies/cookies</googleLink>."
     },
     "section3": {
       "title": "3. Embedded Content",
-      "p1": "Our website embeds a <highlight>Google Maps iframe</highlight> in the footer to show our location. When this iframe loads, Google may set its own cookies on your device in accordance with Google's privacy policy. Apart from Google Analytics, which loads only with your consent (section 2), this is the only third-party element present on the site that may involve cookies. You can review Google's cookie practices at <googleLink>policies.google.com/technologies/cookies</googleLink>."
+      "p1": "Our website embeds a <highlight>Google Maps iframe</highlight> in the footer to show our location. When this iframe loads, Google may set its own cookies on your device in accordance with Google's privacy policy. Apart from Google Analytics and Google Ads, which load only with your consent (section 2), this is the only third-party element present on the site that may involve cookies. You can review Google's cookie practices at <googleLink>policies.google.com/technologies/cookies</googleLink>."
     },
     "section4": {
       "title": "4. Changing Your Choice",
-      "p1": "You can change your Google Analytics choice at any time with “Cookie settings” at the bottom of the site. You also always have full control through your browser settings: you can view, block or delete cookies from any website in its privacy or security settings."
+      "p1": "You can change your Google Analytics and Google Ads choice at any time with “Cookie settings” at the bottom of the site. You also always have full control through your browser settings: you can view, block or delete cookies from any website in its privacy or security settings."
     },
     "section5": {
       "title": "5. Contact",
@@ -4442,8 +4445,27 @@
   },
   "cookieConsent": {
     "label": "Cookie consent",
-    "text": "We use Google Analytics to understand how visitors use the site. These cookies are set only if you accept them. <policyLink>Cookie Policy</policyLink>",
-    "accept": "Accept",
-    "decline": "Decline"
+    "text": "We use Google Analytics to understand how visitors use the site, and Google Ads to count whether an ad led to an enquiry. These cookies are set only if you accept them. <policyLink>Cookie Policy</policyLink>",
+    "acceptAll": "Accept all",
+    "declineAll": "Decline all",
+    "choose": "Choose",
+    "save": "Save my choice",
+    "categories": {
+      "analytics": {
+        "title": "Analytics",
+        "description": "Google Analytics: which pages are visited and where visitors come from."
+      },
+      "advertising": {
+        "title": "Advertising",
+        "description": "Google Ads: whether a sent form came from one of our ads. We do not use them for personalised ads."
+      }
+    }
+  },
+  "thankYouPage": {
+    "metadataTitle": "Thank you | Atlas Fold SEO",
+    "title": "Thank you!",
+    "body": "We have received your request. Your personalized video will arrive by email within 24 hours.",
+    "help": "If you do not see it, check your spam folder or call us on <phoneLink>0877268727</phoneLink>.",
+    "backToHome": "Back to home"
   }
 }

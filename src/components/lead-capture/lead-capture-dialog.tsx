@@ -3,6 +3,7 @@
 import { useActionState } from "react";
 import { useTranslations, useLocale } from "next-intl";
 import Link from "next/link";
+import { useRouter } from "next/navigation";
 import {
   Dialog,
   DialogContent,
@@ -11,6 +12,7 @@ import {
   DialogDescription,
 } from "@/components/ui/dialog";
 import { Label } from "@/components/ui/label";
+import { markLeadSent } from "@/lib/google-tag";
 import { paths, localePath } from "@/lib/paths";
 import { submitLead, type LeadFormState } from "@/components/lead-capture/submit-lead";
 
@@ -30,8 +32,17 @@ export function LeadCaptureDialog({
 }: LeadCaptureDialogProps) {
   const t = useTranslations("leadCapture");
   const locale = useLocale();
+  const router = useRouter();
   const [state, action, isPending] = useActionState<LeadFormState, FormData>(
-    submitLead,
+    async (previous, formData) => {
+      const result = await submitLead(previous, formData);
+      if (result?.success) {
+        markLeadSent();
+        router.push(localePath(locale, paths.pages.thankYou));
+        onOpenChange(false);
+      }
+      return result;
+    },
     null,
   );
 

@@ -42,6 +42,8 @@ export const paths = {
   },
   pages: {
     bestMarketingAgency: "naj-dobrata-marketingova-agenciya-v-sofia",
+    // Shown after a sent form. noindex, so it stays out of the sitemap.
+    thankYou: "blagodarim",
   },
 } as const;
 
